@@ -1,0 +1,5 @@
+docker build -t fm22026-server-php .  
+
+
+
+docker run -d --name fm22026-contenedor-server  -p 8080:80 -v .:/var/www/html fm22026-server-php                          
