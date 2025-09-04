@@ -43,7 +43,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         <input type="radio" name="conversion" value="CtoF"> Celsius ➝ Fahrenheit <br>
         <input type="radio" name="conversion" value="FtoC"> Fahrenheit ➝ Celsius <br><br>
 
-        <input type="submit" value="Convertir">
+        <button type="submit" value="Convertir">Convertir</button>
     </form>
 
     <br>
